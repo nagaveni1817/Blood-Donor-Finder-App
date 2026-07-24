@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="60dp">
+
+        <!-- LOGO -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/blood_logo"
+            android:contentDescription="logo"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- APP NAME -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BLOODLINK"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="10dp" />
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CHOOSE YOUR ACCOUNT"
+            android:textSize="18sp"
+            android:textColor="#E57373"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="40dp" />
+
+        <!-- BUTTONS -->
+
+        <Button
+            android:id="@+id/donorBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="DONOR"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginBottom="15dp"
+            android:layout_marginHorizontal="20dp" />
+
+        <Button
+            android:id="@+id/hospitalBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="HOSPITAL"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginBottom="15dp"
+            android:layout_marginHorizontal="20dp" />
+
+        <Button
+            android:id="@+id/bloodBankBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="BLOOD BANK"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginBottom="15dp"
+            android:layout_marginHorizontal="20dp" />
+
+
+
+    </LinearLayout>
+
+</ScrollView>
