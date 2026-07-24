@@ -135,20 +135,6 @@ app/google-services.json
 
 ---
 
-## 📸 Screenshots
-
-> Screenshots will be added soon.
-
-- Home Screen
-- Login
-- Donor Dashboard
-- Hospital Dashboard
-- Blood Bank Dashboard
-- Search Donor
-- Donation History
-
----
-
 ## 🔮 Future Enhancements
 
 - 📍 GPS-based nearby donor search
